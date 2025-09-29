@@ -1,0 +1,7 @@
+CREATE TABLE users (
+id INT PRIMARY KEY,
+name VARCHAR(100)
+);
+
+ALTER TABLE users
+ADD PRIMARY KEY (name);

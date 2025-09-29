@@ -1,0 +1,6 @@
+CREATE TABLE users (
+id INT PRIMARY KEY,
+email VARCHAR(100) UNIQUE
+);
+ALTER TABLE users
+ADD CONSTRAINT unique_email UNIQUE (email);
